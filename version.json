@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "build": 7,
-  "apk_url": "https://github.com/rokaandrola-source/gaybak-releases/releases/download/v1.0.2/app-arm64-v8a-release.apk",
-  "notes": "تسجيل دخول بالإيميل والباسورد، شاشة حساب جديد، تحميلات على شكل محفظة، إصلاح مشاكل الأصدقاء والملف الشخصي، تخصيص الشريط السفلي"
+  "version": "1.0.3",
+  "build": 8,
+  "apk_url": "https://github.com/rokaandrola-source/gaybak-releases/releases/download/v1.0.3/app-arm64-v8a-release.apk",
+  "notes": "الفتح من غير تسجيل دخول تاني، فتح بالبصمة أو الوش، إصلاح الاسم، محفظة في التحقق البشري، جرس إشعارات، تقويم، جولة أول مرة، لوحة أدمن، ٣ لغات"
 }
