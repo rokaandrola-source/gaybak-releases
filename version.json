@@ -1,6 +1,6 @@
 {
-  "version": "1.0.10",
-  "build": 15,
-  "apk_url": "https://github.com/rokaandrola-source/gaybak-releases/releases/download/v1.0.10/app-arm64-v8a-release.apk",
-  "notes": "ربط العيلة وإصلاح جولة التطبيق"
+  "version": "1.0.11",
+  "build": 16,
+  "apk_url": "https://github.com/rokaandrola-source/gaybak-releases/releases/download/v1.0.11/app-arm64-v8a-release.apk",
+  "notes": "اللوجو والأيقونة الجديدة وزرار آمين"
 }
