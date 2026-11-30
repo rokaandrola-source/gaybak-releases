@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
-  "build": 11,
-  "apk_url": "https://github.com/rokaandrola-source/gaybak-releases/releases/download/v1.0.6/app-arm64-v8a-release.apk",
-  "notes": "الاسم الجديد جِيبَك، وإصلاحات التسجيل"
+  "version": "1.0.7",
+  "build": 12,
+  "apk_url": "https://github.com/rokaandrola-source/gaybak-releases/releases/download/v1.0.7/app-arm64-v8a-release.apk",
+  "notes": "رسائل خطأ أوضح في تسجيل الدخول"
 }
