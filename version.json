@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
-  "build": 12,
-  "apk_url": "https://github.com/rokaandrola-source/gaybak-releases/releases/download/v1.0.7/app-arm64-v8a-release.apk",
-  "notes": "رسائل خطأ أوضح في تسجيل الدخول"
+  "version": "1.0.8",
+  "build": 13,
+  "apk_url": "https://github.com/rokaandrola-source/gaybak-releases/releases/download/v1.0.8/app-arm64-v8a-release.apk",
+  "notes": "اللوجو والأيقونة الجديدة وإصلاح إشعار الذكر"
 }
