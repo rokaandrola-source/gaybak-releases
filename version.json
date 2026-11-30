@@ -1,6 +1,6 @@
 {
-  "version": "1.0.13",
-  "build": 18,
-  "apk_url": "https://github.com/rokaandrola-source/gaybak-releases/releases/download/v1.0.13/app-arm64-v8a-release.apk",
-  "notes": "المتجر وVIP والإعدادات عن بُعد وجولة جديدة"
+  "version": "1.0.14",
+  "build": 19,
+  "apk_url": "https://github.com/rokaandrola-source/gaybak-releases/releases/download/v1.0.14/app-arm64-v8a-release.apk",
+  "notes": "إصلاح كروت المتجر، منح الكوينز من لوحة الأدمن، رفع صورة الإعلان، تعديل بيانات الملف"
 }
