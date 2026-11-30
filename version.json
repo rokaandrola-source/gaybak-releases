@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "build": 9,
-  "apk_url": "https://github.com/rokaandrola-source/gaybak-releases/releases/download/v1.0.4/app-arm64-v8a-release.apk",
-  "notes": "إصلاح التقويم وتسجيل الخروج"
+  "version": "1.0.5",
+  "build": 10,
+  "apk_url": "https://github.com/rokaandrola-source/gaybak-releases/releases/download/v1.0.5/app-arm64-v8a-release.apk",
+  "notes": "إنشاء حساب جديد، دخول بالاسم أو الموبايل، آمين في الأذكار"
 }
