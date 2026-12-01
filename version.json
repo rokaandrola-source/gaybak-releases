@@ -1,6 +1,6 @@
 {
-  "version": "1.0.17",
-  "build": 24,
-  "apk_url": "https://github.com/rokaandrola-source/gaybak-releases/releases/download/v1.0.17/app-arm64-v8a-release.apk",
-  "notes": "لوحة إعدادات أسهل: مفاتيح المميزات، تعديل النصوص، محرر الجولة، وأرقام المكافآت"
+  "version": "1.0.19",
+  "build": 27,
+  "apk_url": "https://github.com/rokaandrola-source/gaybak-releases/releases/download/v1.0.19/app-arm64-v8a-release.apk",
+  "notes": "شكل المؤسس والنائب والـVIP: خلفية ذهبية وتاج للمؤسس، أحمر هادي للنائب، وعلامة VIP مميزة"
 }
