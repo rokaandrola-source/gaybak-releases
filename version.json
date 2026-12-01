@@ -1,6 +1,6 @@
 {
-  "version": "1.0.15",
-  "build": 20,
-  "apk_url": "https://github.com/rokaandrola-source/gaybak-releases/releases/download/v1.0.15/app-arm64-v8a-release.apk",
-  "notes": "رقم العضوية لكل حساب، شاشة الأرقام المحجوزة للأدمن، البحث والعرض برقم العضوية"
+  "version": "1.0.17",
+  "build": 24,
+  "apk_url": "https://github.com/rokaandrola-source/gaybak-releases/releases/download/v1.0.17/app-arm64-v8a-release.apk",
+  "notes": "لوحة إعدادات أسهل: مفاتيح المميزات، تعديل النصوص، محرر الجولة، وأرقام المكافآت"
 }
